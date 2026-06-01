@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>YouTube Layout</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial;
+            background:#f9f9f9;
+        }
+
+        .navbar{
+            width:100%;
+            height:60px;
+            background:white;
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            padding:20px;
+            border-bottom:1px solid #ccc;
+        }
+
+        .logo{
+            font-size:28px;
+            color:red;
+            font-weight:bold;
+        }
+
+        .search{
+            width:500px;
+            height:38px;
+            padding-left:10px;
+        }
+
+        .profile{
+            width:40px;
+            height:40px;
+            background:gray;
+            border-radius:50%;
+        }
+
+        .main{
+            display:flex;
+        }
+
+        .sidebar{
+            width:220px;
+            height:100vh;
+            background:white;
+            padding-top:20px;
+        }
+
+        .menu{
+            width:100%;
+            height:50px;
+            padding-left:20px;
+            line-height:50px;
+        }
+
+        .menu:hover{
+            background:#e5e5e5;
+        }
+
+        .videos{
+            flex:1;
+            padding:20px;
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:space-between;
+        }
+
+        .card{
+            width:30%;
+            height:250px;
+            background:white;
+            margin-bottom:20px;
+            border:1px solid gray;;
+            border-radius:10px;
+        }
+
+         
+
+        .title{
+            padding:10px;
+            font-size:18px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+
+    <div class="navbar">
+
+        <div class="logo">YouTube</div>
+
+        <input type="text" placeholder="Search" class="search">
+
+        <div class="profile"></div>
+
+    </div>
+
+
+    <div class="main">
+
+
+        <div class="sidebar">
+
+            <div class="menu">Home</div>
+            <div class="menu">Shorts</div>
+            <div class="menu">Subscriptions</div>
+            <div class="menu">Library</div>
+            <div class="menu">History</div>
+
+        </div>
+
+
+        <div class="videos">
+
+             <div class="card"></div>
+            <div class="card"></div>
+            <div class="card"></div>
+            <div class="card"></div>
+            <div class="card"></div>
+            <div class="card"></div>
+
+             
+        </div>
+
+    </div>
+
+</body>
+</html>
