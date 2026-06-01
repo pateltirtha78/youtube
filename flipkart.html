@@ -1,0 +1,269 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flipkart Clone</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f1f3f6;
+}
+
+.navbar{
+    background:#2874f0;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.search-box input{
+    width:500px;
+    padding:10px;
+    border:none;
+    border-radius:4px;
+    outline:none;
+}
+
+.nav-links{
+    display:flex;
+    gap:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+.categories{
+    background:white;
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+    padding:15px;
+    margin-top:10px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.category{
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.banner{
+    height:300px;
+    margin:15px;
+    border-radius:10px;
+    background:url("https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=1200")
+    center/cover;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-shadow:2px 2px 5px black;
+}
+
+.banner h1{
+    font-size:50px;
+}
+
+.banner p{
+    font-size:25px;
+}
+
+.section-title{
+    margin:20px;
+    font-size:24px;
+}
+
+.products{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    margin:20px;
+}
+
+.card{
+    width:250px;
+    background:white;
+    border-radius:10px;
+    padding:15px;
+    text-align:center;
+    box-shadow:0 2px 10px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+.card h3{
+    margin-top:10px;
+}
+
+.price{
+    color:green;
+    font-weight:bold;
+    margin-top:5px;
+}
+
+.footer{
+    background:#172337;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+.t{
+
+    .navbar{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .search-box input{
+        width:300px;
+    }
+
+    .categories{
+        flex-wrap:wrap;
+        gap:15px;
+    }
+
+    .banner h1{
+        font-size:35px;
+    }
+
+    .banner p{
+        font-size:18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">Flipkart</div>
+
+    <div class="search-box">
+        <input type="text" placeholder="Search for Products, Brands and More">
+    </div>
+
+    <div class="nav-links">
+        <a href="#">Login</a>
+        <a href="#">Cart</a>
+        <a href="#">Seller</a>
+    </div>
+</nav>
+
+<section class="categories">
+    <div class="category">Mobiles</div>
+    <div class="category">Fashion</div>
+    <div class="category">Electronics</div>
+    <div class="category">Home</div>
+    <div class="category">Appliances</div>
+    <div class="category">Travel</div>
+    <div class="category">Beauty</div>
+    <div class="category">Toys</div>
+</section>
+
+<section class="banner">
+    <h1>Big Billion Days Sale</h1>
+</section>
+
+<h2 class="section-title">Best Deals</h2>
+
+<section class="products">
+
+    <div class="card">
+        <img src="https://th.bing.com/th?q=iPhone+14+Pro+Max+Flipkart&w=120&h=120&c=1&rs=1&qlt=70&o=7&cb=1&dpr=1.3&pid=InlineBlock&rm=3&mkt=en-IN&cc=IN&setlang=en&adlt=moderate&t=1&mw=247"alt="iPhone 15">
+        <h3>iPhone 15</h3>
+        <p class="price">₹69,999</p>
+    </div>
+
+    <div class="card">
+        <img src="https://th.bing.com/th/id/OIP.sZFVfVuZ4GyjW9ao6OCtwwHaHa?w=196&h=195&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="">
+        <h3>Samsung Smart TV</h3>
+        <p class="price">₹29,999</p>
+    </div>
+
+    <div class="card">
+        <img src="https://th.bing.com/th/id/OIP.qMrMAtcqnNAkdG5Rxw6rZwHaE8?w=269&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="">
+        <h3>Gaming Laptop</h3>
+        <p class="price">₹59,999</p>
+    </div>
+
+    <div class="card">
+        <img src="https://th.bing.com/th/id/OIP.rAMTGHyyjcQYqHvxFXmeqQHaHa?w=195&h=195&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="">
+        <h3>Wireless Headphones</h3>
+        <p class="price">₹1,999</p>
+    </div>
+
+    <div class="card">
+        <img src="https://th.bing.com/th/id/OIP.18tc32s6GkPnZv3ENmHEfAHaHa?w=238&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="">
+        <h3>Smart Watch</h3>
+        <p class="price">₹2,499</p>
+    </div>
+
+    <div class="card">
+        <img src="https://th.bing.com/th/id/OIP.NJhuk1IZcnc8M796tSXTsgHaHa?w=186&h=150&c=6&o=7&dpr=1.3&pid=1.7&rm=3" alt="">
+        <h3>Bluetooth Speaker</h3>
+        <p class="price">₹1,299</p>
+    </div>
+
+    <div class="card">
+        <img src="https://th.bing.com/th/id/OIP._zF9HjJNxxJPz3J__-XwAwHaGC?w=196&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="">
+        <h3>Camera</h3>
+        <p class="price">₹19,999</p>
+    </div>
+
+    <div class="card">
+        <img src="https://th.bing.com/th/id/OIP.DuS35FMtGK3u0jUk3ssYeAAAAA?w=206&h=149&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="">
+        <h3>router</h3>
+        <p class="price">₹999</p>
+    </div>
+
+    <div class="card">
+        <img src="https://th.bing.com/th/id/OIP._oeCxBe3Uopx-TtfuvHTBQAAAA?w=173&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="">
+        <h3>drone</h3>
+        <p class="price">₹29,999</p>
+    </div>
+
+    <div class="card">
+        <img src="https://th.bing.com/th/id/OIP.RevCnErO8qdKqrvcGl_pIgAAAA?w=195&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="">
+        <h3>Fitness Band</h3>
+        <p class="price">₹1,499</p>
+    </div>
+
+</section>
+
+<footer class="footer">
+    <h3>Flipkart Clone</h3>
+</footer>
+
+</body>
+</html>
